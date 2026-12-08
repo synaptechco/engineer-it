@@ -1,8 +1,12 @@
 # engineer-it
 
-`/engineer-it` is a collaborative human-AI engineering design skill by [Synaptech](https://synaptechco.com/). You can use it for hardware, software, service, or hybrid products.
+`/engineer-it` is a product-agnostic AI skill by [Synaptech](https://synaptechco.com/) that develops an idea through the full engineering design process. You can use it for software, hardware, services, or any other product.
 
-The skill guides you and an AI partner from an initial idea to product release and post-launch learning. You make the decisions. The AI handles research, structure, tables, and documentation. Each session runs one stage and stores all project state in an `engineering/` folder.
+You and the AI work together in an iterative loop. You do not hand the whole project to the AI, and the AI does not just assign you steps. Both of you contribute at every stage, from framing the opportunity and clarifying requirements to generating concepts, building, and releasing.
+
+Engineering design takes many steps, so running everything in one chat wastes tokens. To save tokens, each stage runs in a new AI session. When a stage finishes, it saves its deliverables and context in `engineering/` so the next session can pick up in series.
+
+Each stage uses focused tasks such as competitive analysis, customer needs research, and ideation tools built for AI agent creativity. The process draws on engineering design best practices from Dr. Chris Mattson, Pahl and Beitz, the V-model, Nielsen Norman Group, and others.
 
 ## Install
 
